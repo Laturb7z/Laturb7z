@@ -26,8 +26,6 @@
  </div>
  
 - ### Tenho um breve conhecimento nas linguagens:
-<div style="display inline_block">
-<img align="center" alt="laturb.java" src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=B40000">
 <img align="center" alt="laturb.py" src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=F7DF1E">
 <img align="center" alt="laturb.c++" src="https://img.shields.io/badge/C%2B%2B-0D1117?style=for-the-badge&logo=c%2B%2B&logoColor=00599C">
 </div>
