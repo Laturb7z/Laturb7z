@@ -18,9 +18,10 @@
 - ### Tecnologias usadas no meu dia a dia:
 <div style="display: inline_block">
 <img align="center" alt="laturb.html" src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26">
+ 
  <img align="center" alt="laturb.css" src="https://img.shields.io/badge/CSS3-23663399?style=for-the-badge&logo=css&logoColor=157286">
  
-<img align="center" alt="laturb.css" src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6">
+<img align="center" alt="laturb.css" src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css&logoColor=1572B6">
 
 <img align="center" alt="laturb.js" src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
 <img align="center" alt="laturb.ts" src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=007ACC">
