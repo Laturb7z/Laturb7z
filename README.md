@@ -1,6 +1,6 @@
  ## Olá, meu nome é Vitor (Laturb7z) 👨🏽‍💻
 - 📆 Tenho 21 anos
-- 💼 Desenvolvedor back-end
+- 💼 Desenvolvedor front-end
 - 🎓 Software Engineering Student
 - 📚 Estudando Node / React / MySql
 
