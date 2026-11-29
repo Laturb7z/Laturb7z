@@ -1,4 +1,4 @@
- ## Olá, meu nome é Vitor (Laturb7z) 👨🏽‍💻
+## Olá, meu nome é Vitor (Laturb7z) 👨🏽‍💻
 - 📆 Tenho 21 anos
 - 💼 Desenvolvedor front-end
 - 🎓 Software Engineering Student
@@ -13,7 +13,8 @@
 ### 🔥 Stats:
 
 <div>
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Laturb7z&theme=whatsapp-dark2" alt="GitHub Streak" /></a>
+<a href="https://git.io/streak-stats">
+<img src="https://streak-stats.demolab.com?user=Laturb7z&theme=whatsapp-dark2" alt="GitHub Streak">
 
 ### My Github Stats:
  
