@@ -13,8 +13,7 @@
 ### 🔥 Stats:
 
 <div>
-<img src="https://streak-stats.demolab.com?user=Laturb7z&theme=black&border_radius=5&locale=pt_BR" alt="GitHub Streak" />
-</div>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Laturb7z&theme=whatsapp-dark2" alt="GitHub Streak" /></a>
 
 ### My Github Stats:
  
