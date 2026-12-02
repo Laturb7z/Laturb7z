@@ -28,11 +28,11 @@
 
 <div>
   <a href="https://github.com/Laturb7z">
-    <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=Laturb7z&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;title_color=006f4c&amp;icon_color=006f4c&amp;text_color=c9d1d9&amp;bg_color=0d1117&amp;cache_seconds=21600" alt="GitHub Stats">
+    <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=Laturb7z&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;title_color=006f4c&amp;icon_color=006f4c&amp;text_color=c9d1d9&amp;bg_color=0d1117" alt="GitHub Stats">
   <a href="https://github.com/Laturb7z">
-    <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laturb7z&amp;layout=compact&amp;hide_border=true&amp;title_color=006f4c&amp;text_color=ff91a4&amp;bg_color=0d1117&amp;cache_seconds=21600" alt="Most Used Languages">
+    <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laturb7z&amp;layout=compact&amp;hide_border=true&amp;title_color=006f4c&amp;text_color=ff91a4&amp;bg_color=0d1117" alt="Most Used Languages">
   <a href="https://github.com/Laturb7z/chess-gaming-js">
-    <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api/pin/?username=Laturb7z&amp;repo=chess-gaming-js&amp;hide_border=true&amp;title_color=006f4c&amp;text_color=ff91a4&amp;bg_color=0d1117&amp;cache_seconds=21600" alt="Chess Gaming JS">
+    <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api/pin/?username=Laturb7z&amp;repo=chess-gaming-js&amp;hide_border=true&amp;title_color=006f4c&amp;text_color=ff91a4&amp;bg_color=0d1117" alt="Chess Gaming JS">
 </div>
 
 ### Tecnologias usadas no meu dia a dia:
