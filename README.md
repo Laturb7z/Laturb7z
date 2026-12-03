@@ -28,13 +28,13 @@
 
 <div>
   <a href="https://github.com/Laturb7z">
-    <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=Laturb7z&amp;cache_seconds=21600;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;title_color=006f4c&amp;icon_color=006f4c&amp;text_color=c9d1d9&amp;bg_color=0d1117" alt="GitHub Stats">
+    <img width="49%" height="195px" src="./assets/github-stats.svg" alt="GitHub Stats">
   </a>
   <a href="https://github.com/Laturb7z">
-    <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laturb7z&amp;cache_seconds=21600;layout=compact&amp;hide_border=true&amp;title_color=006f4c&amp;text_color=ff91a4&amp;bg_color=0d1117" alt="Most Used Languages">
+    <img width="49%" height="195px" src="./assets/top-langs.svg" alt="Most Used Languages">
   </a>
   <a href="https://github.com/Laturb7z/chess-gaming-js">
-    <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api/pin/?username=Laturb7z&amp;cache_seconds=21600;repo=chess-gaming-js&amp;hide_border=true&amp;title_color=006f4c&amp;text_color=ff91a4&amp;bg_color=0d1117" alt="Chess Gaming JS">
+    <img width="49%" height="195px" src="./assets/chess-gaming-js.svg" alt="Chess Gaming JS">
   </a>
 </div>
   
