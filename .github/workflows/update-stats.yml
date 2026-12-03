@@ -58,5 +58,5 @@ jobs:
             exit 0
           fi
 
-          git commit -m "chore: update README stats"
+          git commit -m "update README stats"
           git push
