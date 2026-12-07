@@ -14,6 +14,9 @@
   <a href="https://discord.com/users/558514752947617792">
     <img src="https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=7289DA" alt="Discord">
   </a>
+  <a href="mailto:laturb7z@proton.me">
+  <img src="https://img.shields.io/badge/Proton_Mail-0D1117?style=for-the-badge&logo=protonmail&logoColor=6D4AFF" alt="Proton Mail">
+</a>
 </div>
 
 ### 🔥 Stats:
