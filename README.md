@@ -29,6 +29,8 @@
 
 ### My GitHub Stats:
 
+<!-- GitHub Stats cards are updated daily via GitHub Actions. -->
+
 <div>
   <a href="https://github.com/Laturb7z">
     <img width="49%" height="195px" src="./assets/github-stats.svg" alt="GitHub Stats">
